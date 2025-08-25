@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Isaac Charles – Portfolio</title>
+  <meta name="description" content="Portfolio of Isaac Charles Ezeagbor – IT Professional, Content Writer, Digital Marketer, and Customer Service Specialist." />
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root { --brand-dark: #0f172a; --brand: #14532d; --brand-accent: #22d3ee; --brand-soft: #bbf7d0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Poppins', system-ui, sans-serif; }
+    .glass { backdrop-filter: blur(10px); background: rgba(255,255,255,.07); }
+    .tag { border: 1px solid rgba(255,255,255,.2); }
+    @media print {
+      header, nav, button, .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+      section { page-break-inside: avoid; margin-bottom: 2rem; }
+      h2, h3 { color: #000 !important; }
+      a { color: #000 !important; text-decoration: none; }
+      canvas { display: none !important; }
+      #cover-page { display: block !important; page-break-after: always; }
+    }
+    #cover-page { display: none; }
+    .collapsible { max-height: 0; overflow: hidden; transition: max-height 0.5s ease, padding 0.3s ease; }
+    .collapsible.open { max-height: 500px; padding-top: 0.75rem; }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-black via-gray-900 to-emerald-950 text-white">
+  <!-- PDF Cover Page -->
+  <section id="cover-page" class="h-screen flex flex-col justify-center items-center text-center">
+    <img src="ME ME PASSPORTt.jpg" alt="Isaac Charles" class="w-40 h-40 rounded-full mb-6 border-4 border-gray-300" />
+    <h1 class="text-5xl font-bold mb-4">Isaac Charles Ezeagbor</h1>
+    <p class="text-xl mb-6">IT Professional • Content Writer • Digital Marketer • Customer Service Specialist</p>
+    <p class="mb-2">📞 0913 289 1786</p>
+    <p class="mb-2">✉️ ezeagbor1ofagbor@outlook.com</p>
+    <p>🌐 LinkedIn: <a href="https://www.linkedin.com/in/isaaccharlesezeagbor" target="_blank" class="text-cyan-300 underline">linkedin.com/in/isaaccharlesezeagbor</a></p>
+  </section>
+</body>
+</html>
